@@ -282,4 +282,64 @@ LAST-MODIFIED:20261207T172000Z
 LOCATION:Sydney Cricket Ground\, Sydney
 DESCRIPTION:Trans-Tasman Trophy - 4th Test\, Day 5
 END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-nextgen-nz-r2@sport.mike-carr-f4s
+DTSTAMP:20261213T163500Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:MS: NextGen NZ R2 Hampton Downs
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261213T163500Z
+LOCATION:Hampton Downs Motorsport Park\, Waikato
+DESCRIPTION:Repco NextGen NZ Championship 2026/27 Round 2 - Hampton Downs Allied Petroleum International. Categories: CTFROT\, GR86\, GTRNZ\, BMW Race Driver Series. Fri-Sun race weekend\; session times not yet published.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-nextgen-nz-r3@sport.mike-carr-f4s
+DTSTAMP:20261213T163500Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:MS: NextGen NZ R3 Taupō Historic GP
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261213T163500Z
+LOCATION:Taupo International Motorsport Park
+DESCRIPTION:Repco NextGen NZ Championship 2026/27 Round 3 - Giltrap Group Taupo Historic GP. Categories: CTFROT\, MSC Formula 5000\, historic categories. Fri-Sun race weekend\; session times not yet published.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-nextgen-nz-r4@sport.mike-carr-f4s
+DTSTAMP:20261213T163500Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:MS: NextGen NZ R4 Teretonga
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261213T163500Z
+LOCATION:Teretonga Park\, Invercargill
+DESCRIPTION:Repco NextGen NZ Championship 2026/27 Round 4 - Ascot Park Hotel International. Categories: CTFROT\, GR86\, GT NZ\, TA2\, Porsche\, Mazda. Fri-Sun race weekend\; session times not yet published.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-nextgen-nz-r5@sport.mike-carr-f4s
+DTSTAMP:20261213T163500Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:MS: NextGen NZ R5 NZ Grand Prix
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261213T163500Z
+LOCATION:Highlands Motorsport Park\, Cromwell
+DESCRIPTION:Repco NextGen NZ Championship 2026/27 Round 5 - NAPA 71st New Zealand Grand Prix. Categories: 71st NZ Grand Prix (CTFROT)\, GR86\, GT NZ\, TA2\, Porsche\, Mazda. Fri-Sun race weekend\; session times not yet published.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-nextgen-nz-r6@sport.mike-carr-f4s
+DTSTAMP:20261213T163500Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:MS: NextGen NZ R6 Hampton Downs finale
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261213T163500Z
+LOCATION:Hampton Downs Motorsport Park (National Circuit)\, Waikato
+DESCRIPTION:Repco NextGen NZ Championship 2026/27 Round 6 - Alliance Services Grand Finale. Categories: Season finale: GR86\, GT NZ\, TA2\, Porsche\, Mazda\, GTRNZ. Fri-Sun race weekend\; session times not yet published.
+END:VEVENT
 END:VCALENDAR
