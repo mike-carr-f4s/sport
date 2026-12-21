@@ -2166,17 +2166,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-nrl-r4-warriors@sport.mike-carr-f4s
-DTSTAMP:20261221T044721Z
+DTSTAMP:20261221T062123Z
 DTSTART:20270327T063000Z
 DTEND:20270327T083000Z
 SUMMARY:RL: NQL v NZW
-STATUS:TENTATIVE
-SEQUENCE:0
-LAST-MODIFIED:20261221T044721Z
+STATUS:CONFIRMED
+SEQUENCE:1
+LAST-MODIFIED:20261221T062123Z
 LOCATION:Queensland Country Bank Stadium\, Townsville
-DESCRIPTION:NRL 2027 Round 4 - Cowboys v Warriors\nPROVISIONAL: Round and d
- ate read from the NRL 2027 draw PDF and not yet cross-checked against a se
- cond source\; kick-off time as listed in the draw.
+DESCRIPTION:NRL 2027 Round 4 - Cowboys v Warriors
 BEGIN:VALARM
 UID:2027-nrl-r4-warriors-alarm@sport.mike-carr-f4s
 ACTION:DISPLAY
@@ -2904,17 +2902,15 @@ DESCRIPTION:NASCAR Cup Series 2027. Shane van Gisbergen (Trackhouse). Broc
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-nrl-r11-warriors@sport.mike-carr-f4s
-DTSTAMP:20261221T044721Z
+DTSTAMP:20261221T062123Z
 DTSTART:20270516T060500Z
 DTEND:20270516T080500Z
 SUMMARY:RL: NZW v SGI
-STATUS:TENTATIVE
-SEQUENCE:0
-LAST-MODIFIED:20261221T044721Z
+STATUS:CONFIRMED
+SEQUENCE:1
+LAST-MODIFIED:20261221T062123Z
 LOCATION:Suncorp Stadium\, Brisbane (Magic Round)
-DESCRIPTION:NRL 2027 Round 11 - Warriors v Dragons\nPROVISIONAL: Round and 
- date read from the NRL 2027 draw PDF and not yet cross-checked against a s
- econd source\; kick-off time as listed in the draw.
+DESCRIPTION:NRL 2027 Round 11 - Warriors v Dragons
 BEGIN:VALARM
 UID:2027-nrl-r11-warriors-alarm@sport.mike-carr-f4s
 ACTION:DISPLAY

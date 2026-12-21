@@ -42,8 +42,7 @@
   "minutes": 120,
   "location": "Queensland Country Bank Stadium, Townsville",
   "description": "NRL 2027 Round 4 - Cowboys v Warriors",
-  "status": "provisional",
-  "note": "Round and date read from the NRL 2027 draw PDF and not yet cross-checked against a second source; kick-off time as listed in the draw.",
+  "status": "confirmed",
   "alarm": true
  },
  {
@@ -113,8 +112,7 @@
   "minutes": 120,
   "location": "Suncorp Stadium, Brisbane (Magic Round)",
   "description": "NRL 2027 Round 11 - Warriors v Dragons",
-  "status": "provisional",
-  "note": "Round and date read from the NRL 2027 draw PDF and not yet cross-checked against a second source; kick-off time as listed in the draw.",
+  "status": "confirmed",
   "alarm": true
  },
  {
