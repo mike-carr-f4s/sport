@@ -1,0 +1,179 @@
+[
+ {
+  "uid": "2027-srp-r1-blues",
+  "summary": "RU: BLU v HUR",
+  "start": "2027-02-13T19:05",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Eden Park, Auckland",
+  "description": "Super Rugby Pacific 2027 Round 1 - Blues v Hurricanes",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r2-blues",
+  "summary": "RU: HIG v BLU",
+  "start": "2027-02-20T19:05",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Forsyth Barr Stadium, Dunedin",
+  "description": "Super Rugby Pacific 2027 Round 2 - Highlanders v Blues",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r3-blues",
+  "summary": "RU: BLU v CRU",
+  "start": "2027-02-28T16:00",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Eden Park, Auckland",
+  "description": "Super Rugby Pacific 2027 Round 3 - Blues v Crusaders",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r4-blues",
+  "summary": "RU: BLU v RED",
+  "start": "2027-03-06T16:35",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Eden Park, Auckland",
+  "description": "Super Rugby Pacific 2027 Round 4 - Blues v Queensland Reds",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r5-blues",
+  "summary": "RU: CHF v BLU",
+  "start": "2027-03-13T19:05",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "FMG Stadium Waikato, Hamilton",
+  "description": "Super Rugby Pacific 2027 Round 5 - Chiefs v Blues",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r6-blues",
+  "summary": "RU: DRU v BLU",
+  "start": "2027-03-20T16:35",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Fiji (venue TBC)",
+  "description": "Super Rugby Pacific 2027 Round 6 - Fijian Drua v Blues",
+  "status": "provisional",
+  "note": "Venue in Fiji to be confirmed.",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r7-blues",
+  "summary": "RU: CRU v BLU",
+  "start": "2027-03-26T19:35",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "One NZ Stadium, Christchurch",
+  "description": "Super Rugby Pacific 2027 Round 7 - Crusaders v Blues",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r8-blues",
+  "summary": "RU: BLU v WAR",
+  "start": "2027-04-03T19:35",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "One NZ Stadium, Christchurch",
+  "description": "Super Rugby Pacific 2027 Round 8 - Blues v NSW Waratahs",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r9-blues",
+  "summary": "RU: BLU v CHF",
+  "start": "2027-04-09T19:35",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Eden Park, Auckland",
+  "description": "Super Rugby Pacific 2027 Round 9 - Blues v Chiefs",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r11-blues",
+  "summary": "RU: RED v BLU",
+  "start": "2027-04-24T21:35",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Suncorp Stadium, Brisbane",
+  "description": "Super Rugby Pacific 2027 Round 11 - Queensland Reds v Blues",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r12-blues",
+  "summary": "RU: BLU v BRU",
+  "start": "2027-05-01T19:05",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Eden Park, Auckland",
+  "description": "Super Rugby Pacific 2027 Round 12 - Blues v ACT Brumbies",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r13-blues",
+  "summary": "RU: BLU v DRU",
+  "start": "2027-05-07T19:35",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Eden Park, Auckland",
+  "description": "Super Rugby Pacific 2027 Round 13 - Blues v Fijian Drua",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r14-blues",
+  "summary": "RU: FOR v BLU",
+  "start": "2027-05-15T21:35",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "HBF Park, Perth",
+  "description": "Super Rugby Pacific 2027 Round 14 - Western Force v Blues",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r15-blues",
+  "summary": "RU: WAR v BLU",
+  "start": "2027-05-22T21:35",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Allianz Stadium, Sydney",
+  "description": "Super Rugby Pacific 2027 Round 15 - NSW Waratahs v Blues",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r16-blues",
+  "summary": "RU: BLU v HIG",
+  "start": "2027-05-29T19:05",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Eden Park, Auckland",
+  "description": "Super Rugby Pacific 2027 Round 16 - Blues v Highlanders",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-srp-r17-blues",
+  "summary": "RU: HUR v BLU",
+  "start": "2027-06-04T19:35",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Hnry Stadium, Wellington",
+  "description": "Super Rugby Pacific 2027 Round 17 - Hurricanes v Blues",
+  "status": "confirmed",
+  "alarm": true
+ }
+]

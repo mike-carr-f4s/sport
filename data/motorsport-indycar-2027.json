@@ -1,0 +1,170 @@
+[
+ {
+  "uid": "2027-indycar-r01",
+  "summary": "MS: IndyCar St. Petersburg",
+  "date": "2027-03-05",
+  "end_date": "2027-03-07",
+  "location": "St. Petersburg",
+  "description": "IndyCar Series 2027 Round 1. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r02",
+  "summary": "MS: IndyCar Phoenix",
+  "date": "2027-03-12",
+  "end_date": "2027-03-13",
+  "location": "Phoenix",
+  "description": "IndyCar Series 2027 Round 2. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r03",
+  "summary": "MS: IndyCar Arlington",
+  "date": "2027-03-19",
+  "end_date": "2027-03-21",
+  "location": "Arlington",
+  "description": "IndyCar Series 2027 Round 3. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r04",
+  "summary": "MS: IndyCar Barber Motorsports Park",
+  "date": "2027-04-02",
+  "end_date": "2027-04-04",
+  "location": "Barber Motorsports Park",
+  "description": "IndyCar Series 2027 Round 4. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r05",
+  "summary": "MS: IndyCar Long Beach",
+  "date": "2027-04-16",
+  "end_date": "2027-04-18",
+  "location": "Long Beach",
+  "description": "IndyCar Series 2027 Round 5. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r06",
+  "summary": "MS: IndyCar Indianapolis Road Course",
+  "date": "2027-05-14",
+  "end_date": "2027-05-15",
+  "location": "Indianapolis Road Course",
+  "description": "IndyCar Series 2027 Round 6. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r07",
+  "summary": "MS: IndyCar Indianapolis 500",
+  "date": "2027-05-30",
+  "location": "Indianapolis 500",
+  "description": "IndyCar Series 2027 Round 7. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r08",
+  "summary": "MS: IndyCar Detroit",
+  "date": "2027-06-04",
+  "end_date": "2027-06-06",
+  "location": "Detroit",
+  "description": "IndyCar Series 2027 Round 8. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r09",
+  "summary": "MS: IndyCar World Wide Technology Raceway",
+  "date": "2027-06-12",
+  "end_date": "2027-06-13",
+  "location": "World Wide Technology Raceway",
+  "description": "IndyCar Series 2027 Round 9. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r10",
+  "summary": "MS: IndyCar Road America",
+  "date": "2027-06-25",
+  "end_date": "2027-06-27",
+  "location": "Road America",
+  "description": "IndyCar Series 2027 Round 10. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r11",
+  "summary": "MS: IndyCar Mid-Ohio",
+  "date": "2027-07-02",
+  "end_date": "2027-07-04",
+  "location": "Mid-Ohio",
+  "description": "IndyCar Series 2027 Round 11. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r12",
+  "summary": "MS: IndyCar Barcelona",
+  "date": "2027-07-16",
+  "end_date": "2027-07-18",
+  "location": "Barcelona",
+  "description": "IndyCar Series 2027 Round 12. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r13",
+  "summary": "MS: IndyCar Portland",
+  "date": "2027-07-30",
+  "end_date": "2027-08-01",
+  "location": "Portland",
+  "description": "IndyCar Series 2027 Round 13. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r14",
+  "summary": "MS: IndyCar Markham",
+  "date": "2027-08-13",
+  "end_date": "2027-08-15",
+  "location": "Markham",
+  "description": "IndyCar Series 2027 Round 14. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r15",
+  "summary": "MS: IndyCar Milwaukee Race 1",
+  "date": "2027-08-27",
+  "end_date": "2027-08-28",
+  "location": "Milwaukee Race 1",
+  "description": "IndyCar Series 2027 Round 15. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r16",
+  "summary": "MS: IndyCar Milwaukee Race 2",
+  "date": "2027-08-29",
+  "location": "Milwaukee Race 2",
+  "description": "IndyCar Series 2027 Round 16. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-indycar-r17",
+  "summary": "MS: IndyCar Laguna Seca",
+  "date": "2027-09-03",
+  "end_date": "2027-09-05",
+  "location": "Laguna Seca",
+  "description": "IndyCar Series 2027 Round 17. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ }
+]

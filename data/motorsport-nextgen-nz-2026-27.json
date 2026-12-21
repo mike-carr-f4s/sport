@@ -1,0 +1,57 @@
+[
+ {
+  "uid": "2026-27-nextgen-nz-r2",
+  "summary": "MS: NextGen NZ R2 Hampton Downs",
+  "date": "2027-01-08",
+  "end_date": "2027-01-10",
+  "location": "Hampton Downs Motorsport Park, Waikato",
+  "description": "Repco NextGen NZ Championship 2026/27 Round 2 - Hampton Downs Allied Petroleum International. Categories: CTFROT, GR86, GTRNZ, BMW Race Driver Series.",
+  "status": "provisional",
+  "note": "Fri-Sun race weekend; session times not yet published.",
+  "seq": 1
+ },
+ {
+  "uid": "2026-27-nextgen-nz-r3",
+  "summary": "MS: NextGen NZ R3 Taupō Historic GP",
+  "date": "2027-01-15",
+  "end_date": "2027-01-17",
+  "location": "Taupo International Motorsport Park",
+  "description": "Repco NextGen NZ Championship 2026/27 Round 3 - Giltrap Group Taupo Historic GP. Categories: CTFROT, MSC Formula 5000, historic categories.",
+  "status": "provisional",
+  "note": "Fri-Sun race weekend; session times not yet published.",
+  "seq": 1
+ },
+ {
+  "uid": "2026-27-nextgen-nz-r4",
+  "summary": "MS: NextGen NZ R4 Teretonga",
+  "date": "2027-01-22",
+  "end_date": "2027-01-24",
+  "location": "Teretonga Park, Invercargill",
+  "description": "Repco NextGen NZ Championship 2026/27 Round 4 - Ascot Park Hotel International. Categories: CTFROT, GR86, GT NZ, TA2, Porsche, Mazda.",
+  "status": "provisional",
+  "note": "Fri-Sun race weekend; session times not yet published.",
+  "seq": 1
+ },
+ {
+  "uid": "2026-27-nextgen-nz-r5",
+  "summary": "MS: NextGen NZ R5 NZ Grand Prix",
+  "date": "2027-01-29",
+  "end_date": "2027-01-31",
+  "location": "Highlands Motorsport Park, Cromwell",
+  "description": "Repco NextGen NZ Championship 2026/27 Round 5 - NAPA 71st New Zealand Grand Prix. Categories: 71st NZ Grand Prix (CTFROT), GR86, GT NZ, TA2, Porsche, Mazda.",
+  "status": "provisional",
+  "note": "Fri-Sun race weekend; session times not yet published.",
+  "seq": 1
+ },
+ {
+  "uid": "2026-27-nextgen-nz-r6",
+  "summary": "MS: NextGen NZ R6 Hampton Downs finale",
+  "date": "2027-02-26",
+  "end_date": "2027-02-28",
+  "location": "Hampton Downs Motorsport Park (National Circuit), Waikato",
+  "description": "Repco NextGen NZ Championship 2026/27 Round 6 - Alliance Services Grand Finale. Categories: Season finale: GR86, GT NZ, TA2, Porsche, Mazda, GTRNZ.",
+  "status": "provisional",
+  "note": "Fri-Sun race weekend; session times not yet published.",
+  "seq": 1
+ }
+]

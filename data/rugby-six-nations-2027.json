@@ -1,0 +1,137 @@
+[
+ {
+  "uid": "2027-6n-r1-ire-eng",
+  "summary": "RU: IRE v ENG",
+  "start": "2027-02-05T20:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 1 - Ireland v England",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r1-sco-ita",
+  "summary": "RU: SCO v ITA",
+  "start": "2027-02-06T14:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 1 - Scotland v Italy",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r1-fra-wal",
+  "summary": "RU: FRA v WAL",
+  "start": "2027-02-06T16:40",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 1 - France v Wales",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r2-ita-ire",
+  "summary": "RU: ITA v IRE",
+  "start": "2027-02-13T14:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 2 - Italy v Ireland",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r2-sco-wal",
+  "summary": "RU: SCO v WAL",
+  "start": "2027-02-13T16:40",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 2 - Scotland v Wales",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r2-eng-fra",
+  "summary": "RU: ENG v FRA",
+  "start": "2027-02-14T15:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 2 - England v France",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r3-wal-ire",
+  "summary": "RU: WAL v IRE",
+  "start": "2027-02-20T14:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 3 - Wales v Ireland",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r3-eng-ita",
+  "summary": "RU: ENG v ITA",
+  "start": "2027-02-20T16:40",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 3 - England v Italy",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r3-fra-sco",
+  "summary": "RU: FRA v SCO",
+  "start": "2027-02-21T15:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 3 - France v Scotland",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r4-sco-ire",
+  "summary": "RU: SCO v IRE",
+  "start": "2027-03-05T20:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 4 - Scotland v Ireland",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r4-ita-fra",
+  "summary": "RU: ITA v FRA",
+  "start": "2027-03-06T14:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 4 - Italy v France",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r4-wal-eng",
+  "summary": "RU: WAL v ENG",
+  "start": "2027-03-06T16:40",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 4 - Wales v England",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r5-ita-wal",
+  "summary": "RU: ITA v WAL",
+  "start": "2027-03-13T14:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 5 - Italy v Wales",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r5-eng-sco",
+  "summary": "RU: ENG v SCO",
+  "start": "2027-03-13T16:40",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 5 - England v Scotland",
+  "status": "confirmed"
+ },
+ {
+  "uid": "2027-6n-r5-ire-fra",
+  "summary": "RU: IRE v FRA",
+  "start": "2027-03-13T20:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "description": "Six Nations 2027 Round 5 - Ireland v France",
+  "status": "confirmed"
+ }
+]

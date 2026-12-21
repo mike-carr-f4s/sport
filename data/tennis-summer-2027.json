@@ -1,0 +1,32 @@
+[
+ {
+  "uid": "2027-asb-classic-wta",
+  "summary": "TN: ASB Classic (WTA)",
+  "date": "2027-01-04",
+  "end_date": "2027-01-10",
+  "location": "Manuka Doctor Arena, Auckland",
+  "description": "ASB Classic women's event (WTA 250), tournament week.",
+  "status": "provisional",
+  "note": "Tournament week confirmed; order of play is set day by day."
+ },
+ {
+  "uid": "2027-asb-classic-atp",
+  "summary": "TN: ASB Classic (ATP)",
+  "date": "2027-01-11",
+  "end_date": "2027-01-17",
+  "location": "Manuka Doctor Arena, Auckland",
+  "description": "ASB Classic men's event (ATP 250), tournament week.",
+  "status": "provisional",
+  "note": "Tournament week confirmed; order of play is set day by day."
+ },
+ {
+  "uid": "2027-australian-open",
+  "summary": "TN: Australian Open",
+  "date": "2027-01-17",
+  "end_date": "2027-01-31",
+  "location": "Melbourne Park, Melbourne",
+  "description": "Australian Open 2027 main draw.",
+  "status": "provisional",
+  "note": "Tournament dates confirmed; order of play is set day by day."
+ }
+]

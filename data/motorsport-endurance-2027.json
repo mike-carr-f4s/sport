@@ -1,0 +1,150 @@
+[
+ {
+  "uid": "2027-imsa-daytona24",
+  "summary": "MS: Rolex 24 at Daytona",
+  "date": "2027-01-30",
+  "end_date": "2027-01-31",
+  "location": "Daytona International Speedway",
+  "description": "IMSA WeatherTech 2027 Round 1 - 24 hours.",
+  "status": "provisional",
+  "note": "Race dates confirmed; start time not yet published."
+ },
+ {
+  "uid": "2027-bathurst12h",
+  "summary": "MS: Bathurst 12 Hour",
+  "date": "2027-02-11",
+  "end_date": "2027-02-14",
+  "location": "Mount Panorama Circuit, Bathurst",
+  "description": "Meguiar's Bathurst 12 Hour (Intercontinental GT Challenge). Four-day event; race on the Sunday.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-imsa-sebring12",
+  "summary": "MS: Sebring 12 Hours",
+  "date": "2027-03-20",
+  "location": "Sebring International Raceway",
+  "description": "IMSA WeatherTech 2027 Round 2.",
+  "status": "provisional",
+  "note": "Race date confirmed; start time not yet published."
+ },
+ {
+  "uid": "2027-wec-qatar",
+  "summary": "MS: WEC Qatar 1812km",
+  "date": "2027-03-25",
+  "end_date": "2027-03-27",
+  "location": "Lusail International Circuit",
+  "description": "FIA WEC 2027 Round 1.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-wec-imola",
+  "summary": "MS: WEC 6 Hours of Imola",
+  "date": "2027-04-09",
+  "end_date": "2027-04-11",
+  "location": "Imola",
+  "description": "FIA WEC 2027.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-wec-silverstone",
+  "summary": "MS: WEC 6 Hours of Silverstone",
+  "date": "2027-04-23",
+  "end_date": "2027-04-25",
+  "location": "Silverstone",
+  "description": "FIA WEC 2027.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-wec-spa",
+  "summary": "MS: WEC 6 Hours of Spa",
+  "date": "2027-05-13",
+  "end_date": "2027-05-15",
+  "location": "Spa-Francorchamps",
+  "description": "FIA WEC 2027.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-nur24",
+  "summary": "MS: Nürburgring 24 Hours",
+  "date": "2027-05-27",
+  "end_date": "2027-05-30",
+  "location": "Nürburgring Nordschleife",
+  "description": "ADAC 24h Nürburgring.",
+  "status": "provisional",
+  "note": "Dates reported as tentative; start time not yet published."
+ },
+ {
+  "uid": "2027-wec-lemans",
+  "summary": "MS: 24 Hours of Le Mans",
+  "date": "2027-06-09",
+  "end_date": "2027-06-13",
+  "location": "Circuit de la Sarthe, Le Mans",
+  "description": "FIA WEC 2027. Race week; the 24-hour race runs over the weekend.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-spa24",
+  "summary": "MS: Spa 24 Hours",
+  "date": "2027-06-24",
+  "end_date": "2027-06-27",
+  "location": "Spa-Francorchamps",
+  "description": "CrowdStrike 24 Hours of Spa (GT World Challenge Europe / IGTC).",
+  "status": "provisional",
+  "note": "Dates reported as tentative; start time not yet published."
+ },
+ {
+  "uid": "2027-wec-saopaulo",
+  "summary": "MS: WEC 6 Hours of São Paulo",
+  "date": "2027-07-09",
+  "end_date": "2027-07-11",
+  "location": "Interlagos",
+  "description": "FIA WEC 2027.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-wec-cota",
+  "summary": "MS: WEC Lone Star Le Mans",
+  "date": "2027-09-10",
+  "end_date": "2027-09-12",
+  "location": "Circuit of the Americas, Austin",
+  "description": "FIA WEC 2027.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-wec-fuji",
+  "summary": "MS: WEC 6 Hours of Fuji",
+  "date": "2027-09-24",
+  "end_date": "2027-09-26",
+  "location": "Fuji Speedway",
+  "description": "FIA WEC 2027.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ },
+ {
+  "uid": "2027-imsa-petitlemans",
+  "summary": "MS: Petit Le Mans",
+  "date": "2027-10-09",
+  "location": "Michelin Raceway Road Atlanta",
+  "description": "IMSA WeatherTech 2027 finale - 10 hours.",
+  "status": "provisional",
+  "note": "Race date confirmed; start time not yet published."
+ },
+ {
+  "uid": "2027-wec-bahrain",
+  "summary": "MS: WEC 8 Hours of Bahrain",
+  "date": "2027-11-04",
+  "end_date": "2027-11-06",
+  "location": "Bahrain International Circuit",
+  "description": "FIA WEC 2027 finale.",
+  "status": "provisional",
+  "note": "Event dates confirmed; race start time not yet published."
+ }
+]

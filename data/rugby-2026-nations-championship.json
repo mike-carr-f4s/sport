@@ -1,0 +1,62 @@
+[
+ {
+  "uid": "2026-nc-finals-ire-aus",
+  "summary": "RU: IRE v AUS",
+  "start": "2026-11-27T20:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "location": "Allianz Stadium, London",
+  "description": "Nations Championship finals - 5th place final",
+  "status": "confirmed",
+  "seq": 1,
+  "modified": "20261127T174736Z"
+ },
+ {
+  "uid": "2026-nc-finals-wal-jpn",
+  "summary": "RU: WAL v JPN",
+  "start": "2026-11-28T13:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "location": "Allianz Stadium, London",
+  "description": "Nations Championship finals - 9th place final",
+  "status": "confirmed",
+  "seq": 1,
+  "modified": "20261127T174736Z"
+ },
+ {
+  "uid": "2026-nc-finals-eng-nzl",
+  "summary": "RU: ENG v NZL",
+  "start": "2026-11-28T16:40",
+  "tz": "UTC",
+  "minutes": 120,
+  "location": "Allianz Stadium, London",
+  "description": "Nations Championship finals - 3rd place final",
+  "status": "confirmed",
+  "seq": 1,
+  "modified": "20261127T174736Z"
+ },
+ {
+  "uid": "2026-nc-finals-sco-arg",
+  "summary": "RU: SCO v ARG",
+  "start": "2026-11-29T13:10",
+  "tz": "UTC",
+  "minutes": 120,
+  "location": "Allianz Stadium, London",
+  "description": "Nations Championship finals - 7th place final",
+  "status": "confirmed",
+  "seq": 1,
+  "modified": "20261127T174736Z"
+ },
+ {
+  "uid": "2026-nc-finals-fra-rsa",
+  "summary": "RU: FRA v RSA",
+  "start": "2026-11-29T16:40",
+  "tz": "UTC",
+  "minutes": 120,
+  "location": "Allianz Stadium, London",
+  "description": "Nations Championship finals - Grand Final",
+  "status": "confirmed",
+  "seq": 1,
+  "modified": "20261127T174736Z"
+ }
+]

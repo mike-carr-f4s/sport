@@ -1,0 +1,82 @@
+[
+ {
+  "uid": "2027-bledisloe-anzac-bri",
+  "summary": "RU: AUS v NZL",
+  "date": "2027-04-25",
+  "location": "Suncorp Stadium, Brisbane",
+  "description": "Bledisloe Cup - inaugural Anzac Day Test",
+  "status": "provisional",
+  "note": "Kick-off time not yet announced (early afternoon AEST slot); 30-minute alert will be added once it is."
+ },
+ {
+  "uid": "2027-trc-nzl-rsa-akl",
+  "summary": "RU: NZL v RSA",
+  "start": "2027-07-10T19:10",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Eden Park, Auckland",
+  "description": "Rugby Championship 2027",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-trc-nzl-rsa-chc",
+  "summary": "RU: NZL v RSA",
+  "start": "2027-07-17T19:10",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "One New Zealand Stadium, Christchurch",
+  "description": "Rugby Championship 2027",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-trc-aus-nzl-mcg",
+  "summary": "RU: AUS v NZL",
+  "start": "2027-07-31T15:45",
+  "tz": "Australia/Melbourne",
+  "minutes": 120,
+  "location": "Melbourne Cricket Ground, Melbourne",
+  "description": "Rugby Championship 2027 / Bledisloe Cup",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-trc-nzl-aus-akl",
+  "summary": "RU: NZL v AUS",
+  "start": "2027-08-07T19:10",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Eden Park, Auckland",
+  "description": "Rugby Championship 2027 / Bledisloe Cup",
+  "status": "confirmed",
+  "alarm": true
+ },
+ {
+  "uid": "2027-trc-arg-nzl-1",
+  "summary": "RU: ARG v NZL",
+  "date": "2027-08-21",
+  "description": "Rugby Championship 2027",
+  "status": "provisional",
+  "note": "Date reported as provisional; venue (Argentina or USA) and kick-off not confirmed."
+ },
+ {
+  "uid": "2027-trc-arg-nzl-2",
+  "summary": "RU: ARG v NZL",
+  "date": "2027-08-28",
+  "description": "Rugby Championship 2027",
+  "status": "provisional",
+  "note": "Date reported as provisional; venue (Argentina or USA) and kick-off not confirmed."
+ },
+ {
+  "uid": "2027-nzl-sco-dun",
+  "summary": "RU: NZL v SCO",
+  "start": "2027-09-17T19:10",
+  "tz": "Pacific/Auckland",
+  "minutes": 120,
+  "location": "Forsyth Barr Stadium, Dunedin",
+  "description": "Rugby World Cup warm-up Test",
+  "status": "confirmed",
+  "alarm": true
+ }
+]

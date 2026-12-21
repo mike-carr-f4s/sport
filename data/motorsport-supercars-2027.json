@@ -1,0 +1,142 @@
+[
+ {
+  "uid": "2027-supercars-r01",
+  "summary": "MS: Supercars R1 Sydney Super440",
+  "date": "2027-02-26",
+  "end_date": "2027-02-28",
+  "location": "Sydney Motorsport Park",
+  "description": "Supercars Championship 2027 Round 1. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r02",
+  "summary": "MS: Supercars R2 Tasmania Super440",
+  "date": "2027-03-12",
+  "end_date": "2027-03-14",
+  "location": "Symmons Plains Raceway",
+  "description": "Supercars Championship 2027 Round 2. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r03",
+  "summary": "MS: Supercars R3 Melbourne SuperSprint",
+  "date": "2027-04-01",
+  "end_date": "2027-04-04",
+  "location": "Albert Park Circuit",
+  "description": "Supercars Championship 2027 Round 3. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r04",
+  "summary": "MS: Supercars R4 Christchurch Super440",
+  "date": "2027-05-07",
+  "end_date": "2027-05-09",
+  "location": "Ruapuna Raceway, Christchurch",
+  "description": "Supercars Championship 2027 Round 4. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r05",
+  "summary": "MS: Supercars R5 Taupō Super440",
+  "date": "2027-05-14",
+  "end_date": "2027-05-16",
+  "location": "Taupō International Motorsport Park",
+  "description": "Supercars Championship 2027 Round 5. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r06",
+  "summary": "MS: Supercars R6 Darwin Triple Crown",
+  "date": "2027-06-18",
+  "end_date": "2027-06-20",
+  "location": "Hidden Valley Raceway, Darwin",
+  "description": "Supercars Championship 2027 Round 6. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r07",
+  "summary": "MS: Supercars R7 Townsville 500",
+  "date": "2027-07-09",
+  "end_date": "2027-07-11",
+  "location": "Reid Park Street Circuit, Townsville",
+  "description": "Supercars Championship 2027 Round 7. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r08",
+  "summary": "MS: Supercars R8 Perth Super440",
+  "date": "2027-08-06",
+  "end_date": "2027-08-08",
+  "location": "Wanneroo Raceway, Perth",
+  "description": "Supercars Championship 2027 Round 8. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r09",
+  "summary": "MS: Supercars R9 Sandown 500",
+  "date": "2027-08-27",
+  "end_date": "2027-08-29",
+  "location": "Sandown Raceway, Melbourne",
+  "description": "Supercars Championship 2027 Round 9. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r10",
+  "summary": "MS: Supercars R10 The Bend 500",
+  "date": "2027-09-17",
+  "end_date": "2027-09-19",
+  "location": "The Bend Motorsport Park, Tailem Bend",
+  "description": "Supercars Championship 2027 Round 10. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r11",
+  "summary": "MS: Supercars R11 Bathurst 1000",
+  "date": "2027-10-07",
+  "end_date": "2027-10-10",
+  "location": "Mount Panorama Circuit, Bathurst",
+  "description": "Supercars Championship 2027 Round 11. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r12",
+  "summary": "MS: Supercars R12 Gold Coast 500",
+  "date": "2027-10-22",
+  "end_date": "2027-10-24",
+  "location": "Surfers Paradise Street Circuit",
+  "description": "Supercars Championship 2027 Round 12. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r13",
+  "summary": "MS: Supercars R13 Phillip Island 500",
+  "date": "2027-11-05",
+  "end_date": "2027-11-07",
+  "location": "Phillip Island Grand Prix Circuit",
+  "description": "Supercars Championship 2027 Round 13. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ },
+ {
+  "uid": "2027-supercars-r14",
+  "summary": "MS: Supercars R14 Adelaide Grand Final",
+  "date": "2027-11-25",
+  "end_date": "2027-11-28",
+  "location": "Adelaide Street Circuit",
+  "description": "Supercars Championship 2027 Round 14. Kiwi drivers on the grid.",
+  "status": "provisional",
+  "note": "Dates confirmed; race start times not yet published. Will become timed races with 30-minute alerts once they are."
+ }
+]
